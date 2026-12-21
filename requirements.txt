@@ -6,3 +6,4 @@ scikit-learn
 requests
 werkzeug
 gunicorn
+google-genai
