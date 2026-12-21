@@ -1,8 +1,9 @@
+import os
 import logging
 from flask import Flask, request, jsonify
 from google import genai
 
-from config import GEMINI_API_KEY
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 from backend.db import init_db
 from backend.analytics import forecast_daily_sales, inventory_status
 
