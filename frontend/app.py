@@ -7,7 +7,7 @@ from backend.db import get_db, init_db
 from backend.analytics import clean_sales, business_recommendations, inventory_status
 
 init_db()
-API = "http://127.0.0.1:5000"
+API=https://agrinexa-backend-o8a6.onrender.com
 st.set_page_config(page_title="Agri Nexa", page_icon="🌿", layout="wide")
 
 st.markdown("""
